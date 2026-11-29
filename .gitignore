@@ -24,3 +24,7 @@ target
 # Added by cargo
 
 /target
+
+# Local config with API keys — example lives in config.yaml.example
+# (see SECURITY-ISSUES-2026-11-27.md)
+config.yaml
